@@ -15,7 +15,7 @@ repos:
         args: [--maxkb=1000]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -27,4 +27,4 @@ repos:
       - id: mypy
         args: []
         files: ^(src|tests)/
-        additional_dependencies: ["Pillow>=13.0", "pytest>=9.2", "Send2Trash>=2.2.0", "types-Send2Trash>=2.2.0"]
+        additional_dependencies: ["Pillow>=13.0", "pytest>=9.2", "Send2Trash>=2.2.0", "types-Send2Trash>=2.2.0.20261114"]
