@@ -4,7 +4,11 @@
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14%20%7C%203.15-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A desktop tool that finds duplicate files anywhere under a folder or drive, shows how much space the extra copies use, and lets **you** choose which copies to delete. Scanning never changes anything. Files are deleted only when you tick them and click **Delete**, and they go to the **Recycle Bin**, so you can restore them.
+Find duplicate files across one or more folders or drives—even when the copies have different names. Exact duplicates are confirmed using **SHA-256 content hashes**; optional perceptual hashing (pHash) can also surface visually similar photos.
+
+The workflow is review-first: scan, inspect duplicate groups and wasted space, then choose the specific files to remove. **Scanning is read-only. Nothing is selected or deleted automatically.** Files you explicitly select are sent to the Recycle Bin, where they can be restored.
+
+The app includes a Windows desktop GUI and a command-line scanner. The CLI is report-only and never deletes files.
 
 ![Main window after a scan: summary cards, and duplicate groups expanded to show each copy](docs/images/main-window.png)
 
