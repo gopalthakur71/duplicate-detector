@@ -49,8 +49,8 @@ duplicate-detector-gui = "duplicate_detector.gui:main"
 dev = [
     "pytest>=9.2",
     "pytest-cov>=7.1",
-    "ruff>=0.17.5",
-    "mypy>=2.4",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
     "types-Send2Trash>=2.2.0",
     "pre-commit>=4.7",
 ]
@@ -94,7 +94,7 @@ files = ["src", "tests"]
 warn_unreachable = true
 
 [[tool.mypy.overrides]]
-module = ["imagehash", "imagehash.*"]
+module = ["imagehash", "imagehash>=5.0.3"]
 ignore_missing_imports = true
 
 # Several ttk methods (Notebook.tab/select/index) are unannotated in typeshed.
