@@ -4,4 +4,4 @@
 # Developers: use `uv sync` instead (see CONTRIBUTING.md).
 Send2Trash>=2.2.0
 Pillow>=13.0
-ImageHash>=4.3.2
+ImageHash>=5.0.3
