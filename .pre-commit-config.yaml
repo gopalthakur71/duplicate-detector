@@ -15,16 +15,16 @@ repos:
         args: [--maxkb=1000]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix]
       - id: ruff-format
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.1
+    rev: v2.5.0
     hooks:
       - id: mypy
         args: []
         files: ^(src|tests)/
-        additional_dependencies: ["Pillow>=13.0", "pytest>=9.2", "Send2Trash>=2.2.0", "types-Send2Trash>=2.2.0"]
+        additional_dependencies: ["Pillow>=13.0", "pytest>=9.2", "Send2Trash>=2.2.0", "types-Send2Trash>=2.2.0.20261216"]
